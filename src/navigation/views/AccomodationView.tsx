@@ -140,7 +140,7 @@ function AccommodationView({ role }: { role: string | null }) {
                 Please book your accommodation directly through Häringe Slott’s <a href="https://boka.haringeslott.se/accommodation" target="_blank" rel="noopener noreferrer">booking page</a>.
               </CardText>
               <CardText>
-                When making your reservation, make sure to enter the correct dates and booking code <Emphasis>AAweekend</Emphasis> to access our wedding accommodation booking.
+                When making your reservation, make sure to enter the correct dates and booking code <Emphasis>{role === 'family' ? 'AAwedding' : 'AAweekend'}</Emphasis> to access our wedding accommodation booking.
               </CardText>
               <CardText>
                 The accommodation price is SEK {role === 'family' ? '1400 per person for the wedding' : '2600 per person for the entire wedding weekend'}.
